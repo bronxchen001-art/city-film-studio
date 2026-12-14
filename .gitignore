@@ -1,0 +1,16 @@
+.DS_Store
+dist/
+node_modules/
+__pycache__/
+*.log
+*.mp4
+*.wav
+*.zip
+*.pyc
+.venv/
+examples/*/4K无字底稿/
+examples/*/原始底稿/
+examples/*/制作/concat.txt
+examples/*/制作/super
+examples/*/制作/makeFilm
+examples/*/抖音发布/封面原图.png
